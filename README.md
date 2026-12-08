@@ -74,10 +74,18 @@ Website ini di-deploy menggunakan **GitHub Pages**:
 3. Pada bagian *Source*, pilih branch `main` dan folder `/ (root)`.
 4. Klik **Save**, lalu tunggu beberapa menit sampai website online.
 
-## 👤 Pembuat
-**Rachmat Muhaimin Rustam**
-NIM: 17250381
-GitHub: [@rahmat172](https://github.com/rahmat172)
+## 👥 Pembuat
+Website ini dibuat oleh tim:
+
+| No | NIM | Nama |
+|---|---|---|
+| 1 | 17250499 | Rahmalia Anisa Fitri |
+| 2 | 17250083 | Arjuna |
+| 3 | 17250059 | Dedy Arianto Apu |
+| 4 | 17250381 | Rachmat Muhaimin Rustam |
+| 5 | 17250663 | M. Hairulah |
+
+Repository: [rahmat172/bake5-website](https://github.com/rahmat172/bake5-website)
 
 ## 🙏 Kredit
 - Gambar bersumber dari [Unsplash](https://unsplash.com)
