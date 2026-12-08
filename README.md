@@ -81,9 +81,9 @@ Website ini dibuat oleh tim:
 |---|---|---|
 | 1 | 17250499 | Rahmalia Anisa Fitri (ketua) |
 | 2 | 17250663 | M. Hairulah (wakil) |
-| 3 | 17250059 | Dedy Arianto Apu (anggota) |
-| 4 | 17250381 | Rachmat Muhaimin Rustam (anggota) |
-| 5 | 17250083  | Arjuna (anggota) |
+| 3 | 17250059 | Dedy Arianto Apu|
+| 4 | 17250381 | Rachmat Muhaimin Rustam|
+| 5 | 17250083  | Arjuna |
 
 Repository: [rahmat172/bake5-website](https://github.com/rahmat172/bake5-website)
 
